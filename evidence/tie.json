@@ -1,0 +1,44 @@
+{
+  "input": {
+    "classes": 2,
+    "minimum": 1,
+    "rows": [
+      [
+        "AA",
+        0,
+        1
+      ],
+      [
+        "BB",
+        1,
+        0
+      ],
+      [
+        "CC",
+        2,
+        2
+      ]
+    ]
+  },
+  "best": {
+    "cuts": [
+      0
+    ],
+    "cost": "1/1"
+  },
+  "alternatives": [
+    {
+      "cuts": [
+        1
+      ],
+      "cost": "1/1"
+    },
+    {
+      "cuts": [
+        1
+      ],
+      "cost": "1/1"
+    },
+    null
+  ]
+}

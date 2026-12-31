@@ -1,0 +1,21 @@
+✔ offline observations match both entry points (11.930742ms)
+✔ MI alternative and inclusive boundary (0.199767ms)
+✔ two optima flip AA for free and CC is fixed (2.398675ms)
+✔ zero SSE at extreme integer values (0.64595ms)
+✔ pooled classes can lack a whole panel (1.276608ms)
+✔ reject fraudulent feasibility and infeasibility (5.431713ms)
+✔ corrupt optimum and alternatives fail (17.383216ms)
+✔ paired rows can be reversed or swapped between panels (4.907554ms)
+✔ translating inputs preserves the entire witness cost vector (3.986165ms)
+✔ minimum never improves the relaxed optimum (39.189657ms)
+✔ input shape and spreadsheet hygiene (0.688684ms)
+✔ UTF-8, duplicate keys, decimal, exponent and size (0.764856ms)
+✔ CLI stdin, CSV and malformed bytes (297.263353ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 462.270022
