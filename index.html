@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LegendShift · Shared map classes</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap line">
+        <div class="brand"><i aria-hidden="true"></i>LegendShift</div>
+        <button id="lang">简体中文</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="line intro">
+        <div>
+          <h1 id="title"></h1>
+          <div id="sub"></div>
+        </div>
+        <div class="line" id="presets">
+          <button id="demo"></button><button id="tie"></button><button id="edit"></button>
+        </div>
+      </div>
+      <form id="config" class="line">
+        <label
+          ><span id="bins"></span>
+          <select id="k"></select
+        ></label>
+        <label
+          ><span id="minlabel"></span>
+          <input id="m" type="number" min="1" max="160" required value="4"
+        /></label>
+        <button class="primary" id="apply"></button>
+        <div class="line downloads">
+          <button type="button" id="load"></button
+          ><input type="file" id="file" accept=".json" hidden />
+          <button type="button" id="save"></button><button type="button" id="csv"></button>
+        </div>
+      </form>
+      <div id="alert" role="alert"></div>
+      <div id="result">
+        <section class="sheet">
+          <div class="line heading">
+            <h2 id="view"></h2>
+            <span id="total"></span>
+          </div>
+          <div class="panels">
+            <div>
+              <h3 id="a"></h3>
+              <div id="mapA" class="map"></div>
+            </div>
+            <div>
+              <h3 id="b"></h3>
+              <div id="mapB" class="map"></div>
+            </div>
+          </div>
+          <div id="key"></div>
+          <div id="legend"></div>
+        </section>
+        <section class="inspect line">
+          <div id="detail" aria-live="polite"></div>
+          <button class="primary" id="flip"></button>
+        </section>
+        <p id="help"></p>
+        <section class="sheet">
+          <div class="line heading">
+            <h2 id="records"></h2>
+            <button id="sort"></button>
+          </div>
+          <div id="tableBox">
+            <table>
+              <thead id="head"></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <div class="line pager">
+            <button id="back"></button><span id="count"></span><button id="next"></button>
+          </div>
+        </section>
+      </div>
+      <footer><span id="credit"></span> · <a href="./LICENSE">MIT</a></footer>
+    </main>
+    <dialog id="editor">
+      <form id="input">
+        <h2 id="editTitle"></h2>
+        <p id="rules"></p>
+        <label for="data">ID,A,B</label>
+        <textarea id="data" rows="10" spellcheck="false"></textarea>
+        <div id="invalid" role="alert"></div>
+        <div class="line">
+          <button id="cancel" type="button"></button><button class="primary" id="commit"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
