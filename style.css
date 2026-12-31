@@ -397,3 +397,10 @@ textarea {
 h1 {
   text-wrap: balance;
 }
+
+#config label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 20px;
+}
