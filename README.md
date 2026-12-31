@@ -1,5 +1,7 @@
 # LegendShift
 
+[Open LegendShift](https://loaff123.github.io/legendshift/) · [简体中文](#简体中文)
+
 Michigan went from 174.8 to 178.0 people per square mile between 2010 and 2020. One shared map legend puts the two values in different classes. Move one break from 174.8 to 170.2 and they land in the same class, at a cost of just **0.004124%** more squared error.
 
 LegendShift gives a map editor a way to check each apparent transition. Choose how many regions each class must contain **in each snapshot**. The solver finds a shared legend with the least pooled squared error, then finds the cheapest way to reverse each region’s change flag. Values stay fixed throughout.
